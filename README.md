@@ -4,7 +4,7 @@ From December 26, 2026. Lingoose is in a test phase. This page tells you what we
 
 ## What we save
 
-- **Your account:** your name, your email address and your profile picture, as Google gives them to us when you sign in.
+- **Your account:** your name, your email address and your profile picture, as Google or Apple gives them to us when you sign in. Apple gives us no picture, and you can hide your email address from us there.
 - **Your lessons:** your answers as text, what the app corrected, the tones of your words, your level, your lesson plan and your progress.
 - **Your voice:** recordings of your answers, if you signed in on a screen that tells you about recordings.
 - **How you use the app:** when you open and leave it, which screens you see, which parts of a lesson you finish, your language, your time zone and the app version.
@@ -20,12 +20,12 @@ We do not sell your data. We do not use it for ads.
 
 We share data only with the services that we need to run and improve the app:
 
-- **Google** signs you in, turns your voice into text, and makes the voices in the app. It gets your voice each time that you speak, also if we save no recordings, and the text that the app says to you.
+- **Google** signs you in, if you choose it. It also turns your voice into text, and makes the voices in the app. It gets your voice each time that you speak, also if we save no recordings, and the text that the app says to you.
 - **Ollama** runs the AI models that answer you and plan your lessons. It gets your answers as text.
 - **ElevenLabs** and **Soniox** turn voice into text. They get some recordings, only for our tests.
 - **Neon** runs our server and our database in the USA. Everything that we save is there, except for how you use the app.
 - **PostHog** counts how people use the app, in the USA. It gets the use of the app and a number for your account. It does not get your name, your email address, your answers or your voice. Its servers can see your IP address.
-- **Apple** gives you the app. It can send us crash reports.
+- **Apple** gives you the app, and signs you in, if you choose it. It can send us crash reports.
 
 Each service also has its own privacy policy.
 
