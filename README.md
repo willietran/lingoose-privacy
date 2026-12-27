@@ -1,6 +1,6 @@
-# Lingoose Privacy Policy
+# Saygon Privacy Policy
 
-From December 26, 2026. Lingoose is in a test phase. This page tells you what we save, why, who gets it, and how you delete it. "We" are the people who make Lingoose.
+From December 26, 2026. Saygon is in a test phase. This page tells you what we save, why, who gets it, and how you delete it. "We" are the people who make Saygon.
 
 ## What we save
 
@@ -44,7 +44,7 @@ If a test service already got a recording, its own rules say when it deletes its
 
 ## Children
 
-Lingoose is not made for children under 13. If we learn that we saved something about a younger child, we delete it.
+Saygon is not made for children under 13. If we learn that we saved something about a younger child, we delete it.
 
 ## Questions
 
